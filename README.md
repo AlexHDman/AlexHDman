@@ -1,5 +1,3 @@
-<p align="center"><img src="assets/expc-x-motion.gif" width="128" height="128" alt="EXPC"></p>
-
 <img src="assets/expc-studio.gif" width="100%" alt="Алексей · EXPC Studio · Audio to Text">
 
 ## Проекты
