@@ -6,15 +6,17 @@
 
 <p align="center">
   <a href="https://github.com/AlexHDman/WinStateDiag"><img width="49%" src="assets/projects/WinDiag.webp" alt="WinDiag — Диагностика Windows и оборудования"></a>
-  <a href="https://github.com/AlexHDman/AI-PC-Bench"><img width="49%" src="assets/projects/AI-PC-Bench.webp" alt="AI PC Bench — Сравнение CPU, GPU и NPU в AI-задачах"></a>
+  <a href="https://github.com/AlexHDman/AI-PC-Bench"><img width="49%" src="assets/projects/AI-PC-Bench.webp" alt="AI PC Bench — Тесты CPU, памяти и накопителя; определение NPU"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/AlexHDman/Audio2Text"><img width="49%" src="assets/projects/Audio-to-Text.webp" alt="Audio to Text — Расшифровка аудио и видео в текст"></a>
-  <img width="49%" src="assets/projects/tAIpico.webp" alt="tAIpico — Исправление раскладки клавиатуры">
+  <a href="https://github.com/AlexHDman/tAIpico"><img width="49%" src="assets/projects/tAIpico.webp" alt="tAIpico — Исправление раскладки клавиатуры"></a>
 </p>
 
 <p align="center">
   <img width="49%" src="assets/projects/IPBAN.webp" alt="IPBAN — Блокировка IP при попытках подбора пароля">
-  <img width="49%" src="assets/projects/vocAIbico.webp" alt="vocAIbico — Профессиональный словарь EXPC">
+  <a href="https://github.com/AlexHDman/vocAIbico"><img width="49%" src="assets/projects/vocAIbico.webp" alt="vocAIbico — Диктовка по горячей клавише в Windows"></a>
 </p>
+
+Репозитории tAIpico и vocAIbico доступны по приглашению. Для IPBAN публичная ссылка пока отсутствует.
