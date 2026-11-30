@@ -1,19 +1,12 @@
-<p align="center">
-  <img src="assets/header.png" width="100%" alt="AlexHDman GitHub Profile">
-</p>
+<p align="center"><img src="assets/expc-x-motion.gif" width="128" height="128" alt="EXPC"></p>
 
-<div align="center">
+<img src="assets/expc-studio.gif" width="100%" alt="Алексей · EXPC Studio · Audio to Text">
 
-### PC Engineer • System Integrator • AI Solutions Developer
+## Проекты
 
-**Windows • Hardware • Local AI • RAG • Automation • AI-powered software**
-
-Krasnodar, Russia
-
-</div>
-
----
-
+| Речь и текст | Диагностика | Системные утилиты |
+| --- | --- | --- |
+| Audio to Text · tAIpico · vocAIbico | [AI PC Bench](https://github.com/AlexHDman/AI-PC-Bench) | IPBAN · Uninstaller |
 
 # 🇬🇧 English
 
@@ -24,26 +17,6 @@ I'm Alexey, a PC engineer, system integrator, and AI solutions developer with mo
 Today, my main focus is the development of practical **local AI systems**, intelligent desktop tools, RAG solutions, business automation, and AI-assisted workflows.
 
 I prefer engineering solutions that are **reliable, understandable, maintainable, and useful in real-world work**.
-
-## Current Projects
-
-**AI Switcher**  
-Native Windows keyboard layout correction and intelligent text correction system with optional local AI.
-
-**WhisperKey WLK**  
-Local speech-to-text system based on Whisper with GPU acceleration, custom vocabulary, hotkeys, and portable deployment.
-
-**VisualMind**  
-AI-powered visual workflow and creative generation system.
-
-**WinRepair Pro**  
-Portable Windows diagnostics, repair, and recovery toolkit.
-
-**EXPC**  
-Professional PC systems, diagnostics, service workflows, AI integration, and technology solutions.
-
-**EXPC NewsBot**  
-Automated technology news processing and Telegram publishing workflow.
 
 ## Technologies & Areas
 
@@ -65,26 +38,6 @@ Automated technology news processing and Telegram publishing workflow.
 
 Предпочитаю инженерные решения, которые **надёжны, понятны, сопровождаемы и действительно полезны в работе**.
 
-## Текущие проекты
-
-**AI Switcher**  
-Нативная Windows-система автоматического исправления раскладки и интеллектуальной коррекции текста с поддержкой локального AI.
-
-**WhisperKey WLK**  
-Локальная система распознавания речи на базе Whisper с GPU-ускорением, пользовательским словарём, горячими клавишами и portable-развёртыванием.
-
-**VisualMind**  
-AI-система для визуальных и творческих рабочих процессов.
-
-**WinRepair Pro**  
-Портативный комплекс диагностики, ремонта и восстановления Windows.
-
-**EXPC**  
-Профессиональные компьютеры, диагностика, сервисные технологии и интеграция AI.
-
-**EXPC NewsBot**  
-Автоматизированная система обработки технологических новостей и подготовки публикаций для Telegram.
-
 ## Технологии и направления
 
 `Windows` · `C++` · `Python` · `PowerShell` · `Git` · `GitHub`
@@ -102,5 +55,3 @@ AI-система для визуальных и творческих рабоч
 **Krasnodar • Russia**
 
 </div>
-
-
