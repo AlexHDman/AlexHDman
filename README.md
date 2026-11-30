@@ -1,55 +1,29 @@
-<img src="assets/expc-studio.gif" width="100%" alt="Алексей · EXPC Studio · Audio to Text">
+<img src="assets/expc-studio.gif" width="100%" alt="Алексей · EXPC Studio · Инструменты для Windows и локального AI">
 
 ## Проекты
 
-| Речь и текст | Диагностика | Системные утилиты |
-| --- | --- | --- |
-| Audio to Text · tAIpico · vocAIbico | [AI PC Bench](https://github.com/AlexHDman/AI-PC-Bench) | IPBAN · Uninstaller |
+<p align="center">
+  <a href="https://github.com/AlexHDman/WinStateDiag"><img width="49%" src="assets/projects/WinDiag.webp" alt="WinDiag — Диагностика Windows и оборудования"></a>
+  <a href="https://github.com/AlexHDman/AI-PC-Bench"><img width="49%" src="assets/projects/AI-PC-Bench.webp" alt="AI PC Bench — Сравнение CPU, GPU и NPU в AI-задачах"></a>
+</p>
 
-# 🇬🇧 English
+<p align="center">
+  <a href="https://github.com/AlexHDman/Audio2Text"><img width="49%" src="assets/projects/Audio-to-Text.webp" alt="Audio to Text — Расшифровка аудио и видео в текст"></a>
+  <img width="49%" src="assets/projects/tAIpico.webp" alt="tAIpico — Исправление раскладки клавиатуры">
+</p>
 
-## About Me
-
-I'm Alexey, a PC engineer, system integrator, and AI solutions developer with more than 30 years of practical experience in computer hardware, diagnostics, repair, modernization, Windows systems, networking, and technical support.
-
-Today, my main focus is the development of practical **local AI systems**, intelligent desktop tools, RAG solutions, business automation, and AI-assisted workflows.
-
-I prefer engineering solutions that are **reliable, understandable, maintainable, and useful in real-world work**.
-
-## Technologies & Areas
-
-`Windows` · `C++` · `Python` · `PowerShell` · `Git` · `GitHub`
-
-`Local LLM` · `Whisper` · `RAG` · `llama.cpp` · `AI Automation`
-
-`PC Hardware` · `Diagnostics` · `Networking` · `Windows Server`
-
----
-
-# 🇷🇺 Русский
+<p align="center">
+  <img width="49%" src="assets/projects/IPBAN.webp" alt="IPBAN — Блокировка IP при попытках подбора пароля">
+  <img width="49%" src="assets/projects/vocAIbico.webp" alt="vocAIbico — Профессиональный словарь EXPC">
+</p>
 
 ## Обо мне
 
-Меня зовут Алексей. Я инженер по ПК, системный интегратор и разработчик AI-решений. Более 30 лет занимаюсь компьютерным оборудованием, диагностикой, ремонтом и модернизацией ПК, Windows-системами, сетями и технической поддержкой.
+Я Алексей, инженер по ПК из Краснодара. Больше 30 лет собираю, диагностирую и модернизирую компьютеры. В EXPC разрабатываю инструменты для Windows и локального AI, которые использую в своей работе.
 
-Сегодня основное направление моей работы — разработка практических **локальных AI-систем**, интеллектуальных Windows-приложений, RAG-решений, автоматизация бизнеса и интеграция искусственного интеллекта в реальные рабочие процессы.
+<details>
+<summary>About me · English</summary>
 
-Предпочитаю инженерные решения, которые **надёжны, понятны, сопровождаемы и действительно полезны в работе**.
+I’m Alexey, a PC engineer based in Krasnodar. I’ve spent over 30 years building, diagnosing and upgrading computers. At EXPC I develop Windows utilities and local AI tools for my own engineering work.
 
-## Технологии и направления
-
-`Windows` · `C++` · `Python` · `PowerShell` · `Git` · `GitHub`
-
-`Local LLM` · `Whisper` · `RAG` · `llama.cpp` · `AI Automation`
-
-`PC Hardware` · `Diagnostics` · `Networking` · `Windows Server`
-
----
-
-<div align="center">
-
-### EXPC Design and Production
-
-**Krasnodar • Russia**
-
-</div>
+</details>
