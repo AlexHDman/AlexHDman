@@ -1,5 +1,7 @@
 <img src="assets/expc-studio.gif" width="100%" alt="Алексей · EXPC Studio · Инструменты для Windows и локального AI">
 
+Я Алексей, инженер по ПК из Краснодара. Больше 30 лет собираю, ремонтирую и модернизирую компьютеры. В EXPC пишу программы для задач, с которыми сталкиваюсь сам: диагностики Windows, тестирования железа и локальной обработки речи и текста.
+
 ## Проекты
 
 <p align="center">
@@ -16,14 +18,3 @@
   <img width="49%" src="assets/projects/IPBAN.webp" alt="IPBAN — Блокировка IP при попытках подбора пароля">
   <img width="49%" src="assets/projects/vocAIbico.webp" alt="vocAIbico — Профессиональный словарь EXPC">
 </p>
-
-## Обо мне
-
-Я Алексей, инженер по ПК из Краснодара. Больше 30 лет собираю, диагностирую и модернизирую компьютеры. В EXPC разрабатываю инструменты для Windows и локального AI, которые использую в своей работе.
-
-<details>
-<summary>About me · English</summary>
-
-I’m Alexey, a PC engineer based in Krasnodar. I’ve spent over 30 years building, diagnosing and upgrading computers. At EXPC I develop Windows utilities and local AI tools for my own engineering work.
-
-</details>
