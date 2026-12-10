@@ -17,8 +17,8 @@
 </p>
 
 <p align="center">
-  <img width="49%" src="assets/projects/IPBAN.webp" alt="IPBAN — Блокировка IP при попытках подбора пароля">
+  <a href="https://github.com/AlexHDman/EXPC-IPBan-UI#readme"><img width="49%" src="assets/projects/IPBAN.webp" alt="IPBAN — Блокировка IP при попытках подбора пароля"></a>
   <a href="https://github.com/AlexHDman/vocAIbico#readme"><img width="49%" src="assets/projects/vocAIbico.webp" alt="vocAIbico — Диктовка по горячей клавише в Windows"></a>
 </p>
 
-Репозитории tAIpico и vocAIbico доступны по приглашению. Для IPBAN публичная ссылка пока отсутствует.
+Репозитории tAIpico и vocAIbico доступны по приглашению.
