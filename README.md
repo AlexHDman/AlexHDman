@@ -7,7 +7,7 @@
 <!-- Для каждой карточки проекта ссылка ведёт на репозиторий с #readme. README проекта начинается с баннера. -->
 
 <p align="center">
-  <a href="https://github.com/AlexHDman/WinStateDiag#readme"><img width="49%" src="assets/projects/WinDiag.webp" alt="WinDiag — Диагностика Windows и оборудования"></a>
+  <a href="https://github.com/AlexHDman/WinDiag#readme"><img width="49%" src="assets/projects/WinDiag.webp" alt="WinDiag — Диагностика Windows и оборудования"></a>
   <a href="https://github.com/AlexHDman/AI-PC-Bench#readme"><img width="49%" src="assets/projects/AI-PC-Bench.webp" alt="AI PC Bench — Тесты CPU, памяти и накопителя; определение NPU"></a>
 </p>
 
